@@ -1,0 +1,85 @@
+.iot-connection {
+  background-color: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.iot-connection h2 {
+  margin-top: 0;
+  color: #2c3e50;
+  font-size: 1.2rem;
+}
+
+.connection-controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.connection-controls input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.connection-controls button {
+  padding: 8px 16px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.connection-controls button:hover {
+  background-color: #2980b9;
+}
+
+.connection-status {
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.connection-status span {
+  font-weight: bold;
+}
+
+.connection-status .connected {
+  color: #27ae60;
+}
+
+.connection-status .disconnected {
+  color: #e74c3c;
+}
+
+.simulation-status {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+}
+
+.simulation-status p {
+  margin-top: 0;
+  font-size: 14px;
+  color: #7f8c8d;
+}
+
+.simulation-status button {
+  padding: 6px 12px;
+  background-color: #2ecc71;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background-color 0.2s;
+}
+
+.simulation-status button:hover {
+  background-color: #27ae60;
+}

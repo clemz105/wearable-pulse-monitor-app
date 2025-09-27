@@ -1,0 +1,21 @@
+
+### 2. Enclosure (3D Printable Designs)
+
+#### case_top.stl (OpenSCAD Source)
+```openscad
+module top_case() {
+  difference() {
+    // Main body
+    cube([70, 40, 10], center=true);
+    
+    // ESP32 cutout
+    translate([0, 0, 2])
+      cube([55, 25, 9], center=true);
+    
+    // Sensor window
+    translate([-25, 0, 0])
+      cylinder(d=15, h=20, center=true);
+  }
+}
+
+top_case();
